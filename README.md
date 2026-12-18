@@ -5,7 +5,7 @@ The objective of this project is the create a music synthesizer with the Digilen
 ## Hardware/ Software Used
   
 1.) Zybo Z7-10 FPGA Development Board  
-2.) Headphones with wired audio jack connection
+2.) Headphones with wired audio jack connection  
 3.) Vivado 2023.1  
 - SystemVerilog HDL  
 4.) Vitis 2023.1  
