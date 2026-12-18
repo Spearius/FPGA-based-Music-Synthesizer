@@ -1,0 +1,30 @@
+
+# Vivado generated files
+.Xil/
+*.cache/
+*.runs/
+*.sim/
+*.gen/
+*.hw/
+*.ip_user_files/
+
+# Simulation and implementation outputs
+*.jou
+*.log
+*.str
+*.wdb
+*.vcd
+*.dcp
+*.bit
+*.bin
+*.pb
+
+# Vitis generated build files
+Debug/
+Release/
+*.elf
+*.o
+
+# Temporary files
+*.tmp
+*~
