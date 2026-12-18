@@ -20,7 +20,7 @@ This design involved using the Zynq's ARM processor to communicate with the FPGA
 
 ## Integrated Logic Analyzer Test  
 
-![Vits_Note_Controller_Test](images/Vits_Note_Controller_Test)  
+![Vitis_Note_Controller_Test](images/Vitis_Note_Controller_Test)  
 
 This behavioral simulation was ran through Vivado's Integrated Logic Analyzer (ILA) o test how the Vitis Note Controller chooses which musical noes to play. There was an original issue where the hardware would get initialized properly through Vitis, but the musical notes would not play when ran.  
 The issue involved Clock Domain Crossing (CDC) problems. Different parts of the design ended up running at different clock rates, which caused synchronization errors to occur. So, synchronizers were added to adjust the note frequency clock speeds. That way, the design could communicate betwen different required clock domains.   
