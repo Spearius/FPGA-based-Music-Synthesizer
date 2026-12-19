@@ -50,9 +50,7 @@ In order to use the Integrated Logic Analyzer, the simulation was ran and the IL
 
 Below are the resources utilized to run this design through the programmable logic side:  
 
-### Resource Utilization  
-
-Below is the utilization report of this design:  
+![FPGA Resource Utilization](images/Utilization_Report.png)  
 
 This design used 1,239 LUTs for logic (7.04%), 1,277 flip-flops (3.63%), and 5 DSP slices (6.25%). It also used 478 slices (10.86%) and 64 LUTs as memory (1.07%). No Block RAM was used in this design. Overall, the results show that the music synthesizer uses a small portion of the FPGA's available resources and capabilities, leaving a lot of resources for future improvements.  
 
