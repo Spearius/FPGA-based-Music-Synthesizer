@@ -204,3 +204,9 @@ set_property -dict {PACKAGE_PIN N17 IOSTANDARD LVCMOS33} [get_ports audio_IIC_sd
 set_false_path -to [get_pins -hier -filter {NAME =~ */vitis_note_controller_0/inst/control_meta_reg*/D}]
 set_false_path -to [get_pins -hier -filter {NAME =~ */ack_synchronizer_0/inst/ack_meta_reg/D}]
 set_max_delay -datapath_only -from [get_cells -hier -filter {NAME =~ */axi_gpio_0/*gpio_Data_Out_reg*}] -to [get_cells -hier -filter {NAME =~ */vitis_note_controller_0/inst/note_freq_reg*}] 10.000
+
+
+# Ignore asynchronous AXI-to-audio timing at the first drum
+# synchronizer stage only.
+set drum_meta_pins [get_pins -hier -filter {NAME =~ *vitis_drum_controller_0*drum_meta_reg*/D}]
+set_false_path -from [get_clocks clk_fpga_0] -to $drum_meta_pins
