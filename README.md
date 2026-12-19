@@ -4,12 +4,15 @@ The objective of this project is the create a music synthesizer with the Digilen
 
 ## Hardware/ Software Used
   
-1.) Zybo Z7-10 FPGA Development Board  
-2.) Headphones with wired audio jack connection  
-3.) Vivado 2023.1  
-  - SystemVerilog HDL  
-4.) Vitis 2023.1  
-  - C Programming Language  
+
+## Hardware/Software Used
+
+1. **Zybo Z7-10 FPGA Development Board**
+2. **Headphones** with wired audio jack connection
+3. **Vivado 2023.1**
+   - SystemVerilog HDL
+4. **Vitis 2023.1**
+   - C Programming Language
   
 ## System Architecture  
 
@@ -49,7 +52,6 @@ In order to use the Integrated Logic Analyzer, the simulation was ran and the IL
 ## Utilization Report  
 
 Below are the resources utilized to run this design through the programmable logic side:  
-
 ![FPGA Resource Utilization](images/Utilization_Report.png)  
 
 This design used 1,239 LUTs for logic (7.04%), 1,277 flip-flops (3.63%), and 5 DSP slices (6.25%). It also used 478 slices (10.86%) and 64 LUTs as memory (1.07%). No Block RAM was used in this design. Overall, the results show that the music synthesizer uses a small portion of the FPGA's available resources and capabilities, leaving a lot of resources for future improvements.  
