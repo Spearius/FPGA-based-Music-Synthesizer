@@ -47,7 +47,7 @@ Below is the music note melody using sixteenth, eighth, and quarter notes. There
 
 Below is the output when running the Vitis software application:  
 
-![Image Description](images/Your_Image_Name.png)
+![Music_Synthesizer_Vitis_Output](images/Music_Synthesizer_Vitis_Output.png)
 
 ## Integrated Logic Analyzer Test  
 
